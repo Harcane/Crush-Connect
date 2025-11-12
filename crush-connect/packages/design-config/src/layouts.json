@@ -1,0 +1,40 @@
+{
+  "home": {
+    "blocks": [
+      {
+        "type": "hero",
+        "props": {
+          "heading": "Connectez-vous avec intention",
+          "subheading": "Check-ins, conversations et expériences partagées pour nourrir votre relation.",
+          "ctaLabel": "Inviter mon partenaire"
+        }
+      },
+      {
+        "type": "features",
+        "props": {
+          "items": [
+            {
+              "title": "Bien-être",
+              "description": "Suivez votre humeur et discutez des variations en toute bienveillance."
+            },
+            {
+              "title": "Temps réel",
+              "description": "Messagerie instantanée, appels vidéo et notifications."
+            },
+            {
+              "title": "Jeux",
+              "description": "Renforcez le lien grâce à des activités en duo." 
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "dashboard": {
+    "blocks": [
+      { "type": "metrics" },
+      { "type": "chart" },
+      { "type": "actions" }
+    ]
+  }
+}

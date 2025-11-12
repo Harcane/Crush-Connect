@@ -1,0 +1,22 @@
+{
+  "colors": {
+    "primary": "#7D5CF5",
+    "onPrimary": "#FFFFFF",
+    "secondary": "#F5A623",
+    "onSecondary": "#1E1E2F",
+    "surface": "#FFFFFF",
+    "onSurface": "#2D2A44",
+    "muted": "#6F6B85",
+    "background": "#F2F2FA"
+  },
+  "radii": {
+    "sm": 6,
+    "md": 12,
+    "lg": 20,
+    "pill": 999
+  },
+  "fonts": {
+    "heading": "'DM Sans', sans-serif",
+    "body": "'Inter', sans-serif"
+  }
+}

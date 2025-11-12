@@ -1,0 +1,10 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "jsx": "react-jsx",
+    "types": ["expo"],
+    "baseUrl": "."
+  },
+  "include": ["app/**/*", "App.tsx"],
+  "exclude": ["node_modules", "dist"]
+}

@@ -1,0 +1,19 @@
+{
+  "compilerOptions": {
+    "target": "es2019",
+    "module": "commonjs",
+    "declaration": false,
+    "strict": true,
+    "moduleResolution": "node",
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "baseUrl": ".",
+    "paths": {
+      "@crush/shared/*": ["packages/shared/src/*"],
+      "@crush/ui": ["packages/ui/src"],
+      "@crush/design-config": ["packages/design-config/src"]
+    }
+  },
+  "exclude": ["node_modules", "dist"]
+}
